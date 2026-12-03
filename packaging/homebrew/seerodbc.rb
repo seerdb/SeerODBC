@@ -12,8 +12,8 @@
 class Seerodbc < Formula
   desc "Clean-room ODBC driver for a proprietary database, no vendor client needed"
   homepage "https://github.com/seerdb/SeerODBC"
-  url "https://github.com/seerdb/SeerODBC/archive/refs/tags/0.6.0.tar.gz"
-  sha256 "8f173dfb7b07405b6ca2948d2c03e20fec8666a0c0d01e9f87c06ad17f46f169"
+  url "https://github.com/seerdb/SeerODBC/archive/refs/tags/0.7.0.tar.gz"
+  sha256 "932358ec70efc65b7529e6d2906aaa74a7134662926cd653d61c223892912d6a"
   license "Apache-2.0"
   head "https://github.com/seerdb/SeerODBC.git", branch: "master"
 
